@@ -1,0 +1,10 @@
+# .gitignore file content
+config.env
+build/
+*.log
+!audit.log
+
+# Git commands
+git status
+git add main.c utils.c audit.log .gitignore
+git commit -m "Add source files and gitignore"
